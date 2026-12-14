@@ -1,6 +1,6 @@
 {
   "name": "meterlint",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency static pre-deploy linter that catches serverless, database, and AI bill-bombs and Denial-of-Wallet risks before you deploy.",
   "keywords": [
     "linter",

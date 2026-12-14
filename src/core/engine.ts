@@ -15,7 +15,7 @@ import {
   type Severity,
 } from './types.js';
 
-export const METERLINT_VERSION = '0.1.0';
+export const METERLINT_VERSION = '0.1.1';
 
 export function resolveConfig(config?: ScanConfig): ResolvedScanConfig {
   return {

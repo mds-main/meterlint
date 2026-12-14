@@ -11,6 +11,10 @@ No API keys. No cloud credentials. No servers. Runs locally in milliseconds (`np
 
 **[Try it in your browser (zero backend) →](https://mds-main.github.io/meterlint/)**
 
+<p align="center">
+  <img src="./docs/terminal-preview.svg" alt="meterlint CLI output catching serverless, database, and AI bill-bombs in 14ms" width="840" />
+</p>
+
 ---
 
 ## Quick Start

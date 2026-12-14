@@ -1,5 +1,5 @@
-name: 'meterlint — Pre-Deploy Bill-Bomb & Denial-of-Wallet Linter'
-description: 'Zero-dependency static analyzer that catches serverless, database, and AI cost bombs before you deploy.'
+name: 'meterlint'
+description: 'Zero-dependency static pre-deploy linter that catches serverless, database, and AI bill-bombs and Denial-of-Wallet risks.'
 author: 'mds-main'
 branding:
   icon: 'shield'
