@@ -17,8 +17,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
-          registry-url: 'https://registry.npmjs.org'
+          node-version: 24
           cache: npm
 
       - run: npm ci
@@ -27,12 +26,8 @@ jobs:
       - run: npm test
       - run: npm run dogfood
 
-      - name: Publish to npm (OIDC Trusted Publishing / NPM_TOKEN)
-        if: ${{ env.NPM_TOKEN != '' || github.ref_type == 'tag' }}
-        continue-on-error: true
+      - name: Publish to npm via OIDC Trusted Publishing
         run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2

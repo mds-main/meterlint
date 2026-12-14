@@ -1,6 +1,8 @@
 # meterlint
 
 [![CI](https://github.com/mds-main/meterlint/actions/workflows/ci.yml/badge.svg)](https://github.com/mds-main/meterlint/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/meterlint.svg)](https://www.npmjs.com/package/meterlint)
+[![npm downloads](https://img.shields.io/npm/dm/meterlint.svg)](https://www.npmjs.com/package/meterlint)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
 [![Live Playground](https://img.shields.io/badge/playground-try%20online-f97316.svg)](https://mds-main.github.io/meterlint/)

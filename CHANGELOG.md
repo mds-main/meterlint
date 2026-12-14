@@ -2,6 +2,12 @@
 
 All notable changes to `meterlint` are documented in this file.
 
+## [0.2.1] - 2026-12-14
+
+### Changed
+- Upgraded `.github/workflows/release.yml` to Node 24 pure npm OIDC Trusted Publishing with cryptographic provenance (`--provenance`, zero stored tokens).
+- Added live npm version and monthly downloads badges to `README.md`.
+
 ## [0.2.0] - 2026-12-14
 
 ### Added
