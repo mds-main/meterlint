@@ -119,7 +119,7 @@ const single = scanInBrowser('next.config.ts', sourceText);
 
 ---
 
-## Built-In Rules (20 Rules Across 4 Metered Surfaces)
+## Built-In Rules (22 Rules Across 4 Metered Surfaces — TS/JS, SQL, Config & Python)
 
 ### AI / LLM (`ai/*`)
 | Rule | Severity | What it catches |
@@ -130,6 +130,8 @@ const single = scanInBrowser('next.config.ts', sourceText);
 | `ai/missing-timeout` | `medium` | LLM calls missing `abortSignal`, `signal`, or `timeout`. |
 | `ai/unguarded-public-endpoint` | `critical` | Next.js Route Handlers or `'use server'` actions calling LLMs without auth or rate limiting. |
 | `ai/excessive-retries` | `high` | LLM SDK clients configured with `maxRetries > 3`. |
+| `ai/python-missing-max-tokens` | `high` | Python OpenAI / Anthropic / Google GenAI calls omitting `max_tokens` / `max_completion_tokens` / `max_output_tokens`. |
+| `ai/python-call-in-loop` | `critical` | Python LLM API calls nested inside `for`, `async for`, `while` loops, or comprehensions. |
 
 ### Serverless, Edge & CDN (`serverless/*`)
 | Rule | Severity | What it catches |

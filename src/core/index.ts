@@ -5,6 +5,7 @@ export { formatPretty, type PrettyOptions } from './formatters/pretty.js';
 export { formatSarif } from './formatters/sarif.js';
 export { extractCronEntries, getCronMinIntervalMinutes, stripSqlComments } from './parser/config-parsers.js';
 export { parseScript } from './parser/js-lexer.js';
+export { parsePython, type ParsedPython, type PythonCallSite } from './parser/py-lexer.js';
 export { ALL_RULES as rules, RULES_BY_ID } from './rules/index.js';
 export {
   SEVERITY_ORDER,

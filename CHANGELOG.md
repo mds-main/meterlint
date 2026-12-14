@@ -2,6 +2,15 @@
 
 All notable changes to `meterlint` are documented in this file.
 
+## [0.2.0] - 2026-12-14
+
+### Added
+- Zero-dependency linear-time $O(n)$ Python structural parser (`src/core/parser/py-lexer.ts`, browser-safe & ReDoS-safe).
+- New rule `ai/python-missing-max-tokens`: flags Python OpenAI, Anthropic, and Google GenAI calls missing output token caps (closes #2).
+- New rule `ai/python-call-in-loop`: flags Python LLM SDK calls inside `for`, `async for`, `while` loops, and comprehensions.
+- Extended `db/select-star` to inspect Python database queries (`execute()`, `text()`, `fetch()`).
+- Added a **Python FastAPI + OpenAI** preset to the live GitHub Pages browser playground.
+
 ## [0.1.1] - 2026-12-14
 
 ### Changed

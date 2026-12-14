@@ -41,7 +41,7 @@ describe('Output formatters', () => {
     expect(sarif.version).toBe('2.1.0');
     expect(sarif.runs).toHaveLength(1);
     expect(sarif.runs[0].tool.driver.name).toBe('meterlint');
-    expect(sarif.runs[0].tool.driver.rules).toHaveLength(20);
+    expect(sarif.runs[0].tool.driver.rules).toHaveLength(22);
     expect(sarif.runs[0].results.length).toBe(sampleResult.findings.length);
     expect(sarif.runs[0].results[0].locations[0].physicalLocation.artifactLocation.uri).toBe(
       'app/api/chat/route.ts',

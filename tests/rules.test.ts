@@ -5,10 +5,10 @@ function ruleIds(filePath: string, content: string, sizeBytes?: number): string[
   return scanSource(filePath, content, undefined, sizeBytes).findings.map((f) => f.ruleId);
 }
 
-describe('meterlint v0.1 rule catalog (20 rules)', () => {
-  it('registers exactly 20 unique rules', () => {
-    expect(rules).toHaveLength(20);
-    expect(new Set(rules.map((r) => r.id)).size).toBe(20);
+describe('meterlint v0.2 rule catalog (22 rules)', () => {
+  it('registers exactly 22 unique rules', () => {
+    expect(rules).toHaveLength(22);
+    expect(new Set(rules.map((r) => r.id)).size).toBe(22);
   });
 
   // --- AI / LLM (6) ---

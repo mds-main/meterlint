@@ -21,7 +21,7 @@ const SKIP_DIRS = new Set([
 ]);
 
 const TEXT_FILE_PATTERN =
-  /\.(?:[cm]?[jt]sx?|sql|toml|ya?ml)$/i;
+  /\.(?:[cm]?[jt]sx?|py|sql|toml|ya?ml)$/i;
 
 const CONFIG_JSON_NAMES = new Set([
   'vercel.json',

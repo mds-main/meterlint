@@ -60,6 +60,24 @@ export async function GET() {
 }`,
   },
   {
+    name: 'Python FastAPI + OpenAI',
+    path: 'app/worker.py',
+    code: `from openai import OpenAI
+
+client = OpenAI()
+
+def summarize_all(cursor, docs):
+    cursor.execute("SELECT * FROM documents WHERE pending = true")
+    results = []
+    for doc in docs:
+        res = client.chat.completions.create(
+            model="gpt-4o",
+            messages=[{"role": "user", "content": doc}],
+        )
+        results.append(res)
+    return results`,
+  },
+  {
     name: 'Unverified Webhook',
     path: 'app/api/webhooks/stripe/route.ts',
     code: `import { generateText } from 'ai';

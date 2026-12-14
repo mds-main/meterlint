@@ -3,6 +3,8 @@ import { aiCallInLoop } from './ai/call-in-loop.js';
 import { aiExcessiveRetries } from './ai/excessive-retries.js';
 import { aiMissingMaxTokens } from './ai/missing-max-tokens.js';
 import { aiMissingTimeout } from './ai/missing-timeout.js';
+import { aiPythonCallInLoop } from './ai/python-call-in-loop.js';
+import { aiPythonMissingMaxTokens } from './ai/python-missing-max-tokens.js';
 import { aiUnboundedAgentSteps } from './ai/unbounded-agent-steps.js';
 import { aiUnguardedPublicEndpoint } from './ai/unguarded-public-endpoint.js';
 import { apiNoStoreFetchInRsc } from './api/no-store-fetch-in-rsc.js';
@@ -21,13 +23,15 @@ import { serverlessUnboundedStaticParams } from './serverless/unbounded-static-p
 import { serverlessWildcardImageRemotePatterns } from './serverless/wildcard-image-remote-patterns.js';
 
 export const ALL_RULES: readonly Rule[] = [
-  // AI / LLM (6)
+  // AI / LLM (8)
   aiMissingMaxTokens,
   aiUnboundedAgentSteps,
   aiCallInLoop,
   aiMissingTimeout,
   aiUnguardedPublicEndpoint,
   aiExcessiveRetries,
+  aiPythonMissingMaxTokens,
+  aiPythonCallInLoop,
   // Serverless / Edge / CDN (7)
   serverlessWildcardImageRemotePatterns,
   serverlessMiddlewareMissingMatcher,

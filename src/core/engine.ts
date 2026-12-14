@@ -1,5 +1,6 @@
 import { stripSqlComments } from './parser/config-parsers.js';
 import { parseScript } from './parser/js-lexer.js';
+import { parsePython } from './parser/py-lexer.js';
 import { ALL_RULES } from './rules/index.js';
 import {
   SEVERITY_ORDER,
@@ -15,7 +16,7 @@ import {
   type Severity,
 } from './types.js';
 
-export const METERLINT_VERSION = '0.1.1';
+export const METERLINT_VERSION = '0.2.0';
 
 export function resolveConfig(config?: ScanConfig): ResolvedScanConfig {
   return {
@@ -103,6 +104,8 @@ export function scanFiles(files: readonly FileInput[], config?: ScanConfig): Sca
       if (!cachedExtraIgnores) {
         if (/\.sql$/i.test(file.path)) {
           cachedExtraIgnores = stripSqlComments(file.content).ignores;
+        } else if (/\.py$/i.test(file.path)) {
+          cachedExtraIgnores = parsePython(file.path, file.content).ignores;
         } else if (/\.(?:toml|ya?ml)$/i.test(file.path)) {
           cachedExtraIgnores = extractHashIgnores(file.content);
         } else {

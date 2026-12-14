@@ -4,8 +4,39 @@ export function isJsTsFile(filePath: string): boolean {
   return /\.(?:[cm]?[jt]sx?)$/i.test(filePath);
 }
 
+export function isPythonFile(filePath: string): boolean {
+  return /\.py$/i.test(filePath);
+}
+
 export function isSqlFile(filePath: string): boolean {
   return /\.sql$/i.test(filePath);
+}
+
+export const PYTHON_AI_GEN_SUFFIXES = [
+  '.chat.completions.create',
+  '.completions.create',
+  '.responses.create',
+  '.messages.create',
+  '.messages.stream',
+  '.generate_content',
+  '.generate_content_stream',
+];
+
+export const PYTHON_AI_EXTRA_SUFFIXES = [
+  '.embeddings.create',
+  '.images.generate',
+  '.audio.speech.create',
+];
+
+export function isPythonAiGenCall(callee: string): boolean {
+  return PYTHON_AI_GEN_SUFFIXES.some((suffix) => callee.endsWith(suffix));
+}
+
+export function isPythonAnyAiCall(callee: string): boolean {
+  return (
+    isPythonAiGenCall(callee) ||
+    PYTHON_AI_EXTRA_SUFFIXES.some((suffix) => callee.endsWith(suffix))
+  );
 }
 
 export function isNextConfigFile(filePath: string): boolean {
